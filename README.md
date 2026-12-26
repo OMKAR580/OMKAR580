@@ -52,8 +52,8 @@
 <!-- RECENT_REPOS_START -->
 | 🚀 Project | 📝 Description | 🛠️ Tech |
 |:-----------|:---------------|:--------|
-| [Driftx-platform](https://github.com/OMKAR580/Driftx-platform) | Building something awesome... | 💙 `TypeScript` |
 | [nutrigram](https://github.com/OMKAR580/nutrigram) | Nutrigram – Online Store Platform | ⚡ `JavaScript` |
+| [Driftx-platform](https://github.com/OMKAR580/Driftx-platform) | Building something awesome... | 💙 `TypeScript` |
 | [Striver-A2Z-DSA](https://github.com/OMKAR580/Striver-A2Z-DSA) | Building something awesome... | ⚡ `JavaScript` |
 <!-- RECENT_REPOS_END -->
 
